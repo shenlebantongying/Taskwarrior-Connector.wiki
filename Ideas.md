@@ -1,0 +1,1 @@
++ In web extension side -> allow user pass an arbitrary string for task creation -> so that they can for example let all entried created by the connecter to be under certain project
